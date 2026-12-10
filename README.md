@@ -100,7 +100,7 @@ A Python-based tool designed to remove watermarks from manga, manhwa, and manhua
 
 ---
 
-## 🧰 My Toolbox
+## 🧰 My Toolbox (Learning + Know)
 
 **Languages**
 
