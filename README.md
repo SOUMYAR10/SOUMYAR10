@@ -139,6 +139,7 @@ A Python-based tool designed to remove watermarks from manga, manhwa, and manhua
 <img src="https://streak-stats.demolab.com/?user=SOUMYAR10&theme=gotham&hide_border=true" width="75%" />
 
 </div>
+
 ---
 
 ## 🚀🪐 My Contribution Journey
