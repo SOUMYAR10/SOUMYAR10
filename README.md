@@ -136,16 +136,9 @@ A Python-based tool designed to remove watermarks from manga, manhwa, and manhua
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SOUMYAR10&show_icons=true&theme=gotham&hide_border=true&include_all_commits=true" />
-
-<img width="49%" src="https://streak-stats.demolab.com/?user=SOUMYAR10&theme=gotham&hide_border=true" />
-
-<br/><br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SOUMYAR10&theme=gotham&hide_border=true&layout=compact&langs_count=8" />
+<img src="https://streak-stats.demolab.com/?user=SOUMYAR10&theme=gotham&hide_border=true" width="75%" />
 
 </div>
-
 ---
 
 ## 🐍 My Contribution Journey
@@ -157,16 +150,6 @@ A Python-based tool designed to remove watermarks from manga, manhwa, and manhua
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SOUMYAR10/Profile/output/github-contribution-grid-snake.svg" />
   <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/SOUMYAR10/Profile/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
-
-</div>
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=SOUMYAR10&theme=darkhub&no-frame=true&no-bg=true&margin-w=8" width="100%" />
 
 </div>
 
