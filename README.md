@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:164e4a,100:7aa2a1&height=190&section=header&text=Soumya&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Builder%20%7C%20Curious%20Mind&descSize=16&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:164e4a,100:7aa2a1&height=190&section=header&text=Shirish&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Builder%20%7C%20Curious%20Mind&descSize=16&descAlignY=58" width="100%" />
 
 <a href="https://github.com/SOUMYAR10">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=7AA2A1&center=true&vCenter=true&width=700&lines=Building+things+I+wish+existed.;Flutter+%7C+Python+%7C+AI%2FML;Automating+the+boring+stuff.;Anime+%26+Manga+Enthusiast.;Always+learning.+Always+building." alt="Typing SVG" />
@@ -23,7 +23,7 @@
 
 ## `whoami`
 
-I'm Aki, a developer and BCA student who enjoys building things, experimenting with technology, and learning how complex systems work.
+I'm Shirish, a developer and BCA student who enjoys building things, experimenting with technology, and learning how complex systems work.
 
 I don't just want to use software. I want to understand how it works, improve it, and occasionally build my own version of it.
 
