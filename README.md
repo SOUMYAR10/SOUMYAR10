@@ -136,12 +136,13 @@ A Python-based tool designed to remove watermarks from manga, manhwa, and manhua
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=SOUMYAR10&theme=gotham&hide_border=true&include_all_commits=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SOUMYAR10&show_icons=true&theme=gotham&hide_border=true&include_all_commits=true" />
+
 <img width="49%" src="https://streak-stats.demolab.com/?user=SOUMYAR10&theme=gotham&hide_border=true" />
 
 <br/><br/>
 
-<img width="45%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=SOUMYAR10&theme=gotham&hide_border=true&layout=compact&langs_count=8" />
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SOUMYAR10&theme=gotham&hide_border=true&layout=compact&langs_count=8" />
 
 </div>
 
@@ -151,7 +152,11 @@ A Python-based tool designed to remove watermarks from manga, manhwa, and manhua
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SOUMYAR10/SOUMYAR10/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SOUMYAR10/Profile/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SOUMYAR10/Profile/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/SOUMYAR10/Profile/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 </div>
 
