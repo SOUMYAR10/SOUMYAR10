@@ -45,7 +45,7 @@ I don't just want to use software. I want to understand how it works, improve it
 
 </div>
 
-### 🎬 Flurre — Anime Tracking Application
+### 🎬 Flurre | Anime Tracking Application
 
 A personal anime tracking desktop application built with Flutter.
 
@@ -64,7 +64,7 @@ A personal anime tracking desktop application built with Flutter.
 
 </div>
 
-### 🤖 KOKO_RAW — Scanlation Automation Bot
+### 🤖 KOKO_RAW - Scanlation Automation Bot
 
 A Discord bot for tracking manga and manhwa releases across different platforms.
 
@@ -85,7 +85,7 @@ A Discord bot for tracking manga and manhwa releases across different platforms.
 
 </div>
 
-### 🖼️ UNWMStudio — Manga & Manhwa Watermark Removal Studio
+### 🖼️ UNWMStudio • Manga & Manhwa Watermark Removal Studio
 
 A Python-based tool designed to remove watermarks from manga, manhwa, and manhua pages, with both CLI and browser-based GUI workflows.
 
