@@ -23,7 +23,7 @@
 
 ## `whoami`
 
-I'm Soumya, a developer and BCA student who enjoys building things, experimenting with technology, and learning how complex systems work.
+I'm Aki, a developer and BCA student who enjoys building things, experimenting with technology, and learning how complex systems work.
 
 I don't just want to use software. I want to understand how it works, improve it, and occasionally build my own version of it.
 
@@ -141,7 +141,7 @@ A Python-based tool designed to remove watermarks from manga, manhwa, and manhua
 </div>
 ---
 
-## 🐍 My Contribution Journey
+## 🚀🪐 My Contribution Journey
 
 <div align="center">
 
