@@ -1,6 +1,6 @@
 <!--
   GitHub Profile README
-  Repository: SOUMYAR10/Profile
+  Repository: SOUMYAR10/SOUMYAR10
   Theme: Gotham / Dark Teal
 -->
 
@@ -151,7 +151,7 @@ A Python-based tool designed to remove watermarks from manga, manhwa, and manhua
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SOUMYAR10/Profile/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+<img src="https://raw.githubusercontent.com/SOUMYAR10/SOUMYAR10/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 
 </div>
 
