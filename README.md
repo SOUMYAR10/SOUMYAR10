@@ -79,8 +79,8 @@ A Discord bot for tracking manga and manhwa releases across different platforms.
 
 <div align="center">
 
-<a herf="https://github.com/SOUMYAR10/UNWMStudio")
-<img src="https://img.shields.io/badge/03-MANGATL--AI-164e4a?style=for-the-badge" />
+<a href="https://github.com/SOUMYAR10/UNWMStudio">
+  <img src="https://img.shields.io/badge/03-UNWMSTUDIO-164e4a?style=for-the-badge" alt="UNWMStudio" />
 </a>
 
 </div>
