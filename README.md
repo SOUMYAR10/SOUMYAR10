@@ -39,7 +39,7 @@ I don't just want to use software. I want to understand how it works, improve it
 
 <div align="center">
 
-<a href="https://github.com/SOUMYAR10">
+<a href="https://github.com/SOUMYAR10/flurre">
 <img src="https://img.shields.io/badge/01-FLURRE-164e4a?style=for-the-badge" />
 </a>
 
@@ -79,20 +79,24 @@ A Discord bot for tracking manga and manhwa releases across different platforms.
 
 <div align="center">
 
+<a herf="https://github.com/SOUMYAR10/UNWMStudio")
 <img src="https://img.shields.io/badge/03-MANGATL--AI-164e4a?style=for-the-badge" />
+</a>
 
 </div>
 
-### 🈶 MangaTL AI — Translation Research
+### 🖼️ UNWMStudio — Manga & Manhwa Watermark Removal Studio
 
-An ongoing project exploring specialized AI translation models for manga and manhwa.
+A Python-based tool designed to remove watermarks from manga, manhwa, and manhua pages, with both CLI and browser-based GUI workflows.
 
-- Japanese, Korean, and Chinese to English translation.
-- Dataset preparation and alignment.
-- LLM fine-tuning and LoRA experimentation.
-- Translation pipelines and glossary management.
+- Translucent watermark extraction and removal.
+- Automatic detection of multiple watermark instances.
+- Batch processing across chapter folders.
+- Interactive GUI with before-and-after previews.
+- Support for opaque watermark removal through inpainting.
+- Safe in-place processing with staging and rollback support.
 
-**Exploring:** Python · LLMs · PyTorch · Hugging Face
+**Stack:** Python · OpenCV · NumPy · Pillow · HTML · JavaScript
 
 ---
 
